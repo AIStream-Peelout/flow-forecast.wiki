@@ -1,0 +1,1 @@
+Meta data information is stored in two separate csv files and tables on BigQuery. One ta
