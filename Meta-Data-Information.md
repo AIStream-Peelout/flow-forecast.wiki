@@ -16,5 +16,5 @@ FROM cte
 WHERE rn <= 3
 ORDER BY distance, rn;
 ```
-*** Calculating Updates **
+***Calculating Updates**
 
