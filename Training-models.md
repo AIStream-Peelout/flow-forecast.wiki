@@ -3,7 +3,7 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 
 ```json
 {
-"model_name": "name of model here"
+"model_name": "name of model here",
 "model_params": {
  } 
 }
