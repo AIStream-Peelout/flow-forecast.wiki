@@ -5,7 +5,17 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 {
 "model_name": "name of model here",
 "model_params": {
- } 
+
+ },
+"dataset_params":
+{
+"batch_size":int,
+"forecast_history":int,
+"forecast_length":int 
+},
+
+"wandb":bool
+
 }
 
 ```
