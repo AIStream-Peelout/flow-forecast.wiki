@@ -41,6 +41,7 @@ ORDER BY distance, rn;
 ```
 **Calculating Updates**
 
-** Datetime Standardization**
+**Datetime Standardization**
 
-All date time data has been standardized to the following format `dt = datetime.strptime(x, "%Y-%m-%d %H:%M")`
+All date time data has been standardized to the following format 
+`dt = datetime.strptime(x, "%Y-%m-%d %H:%M")`
