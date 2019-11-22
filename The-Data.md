@@ -1,4 +1,4 @@
-Meta data information is stored in a json file in the following format
+Meta data information is stored in a json file in the following format. Each river json file is named `gage_id.json` 
 ```
 ├────────
        │   └── "river"
@@ -12,11 +12,11 @@ Meta data information is stored in a json file in the following format
        |       ├── "longitude": float
        |       ├── "flow_min": float
        |       ├── "flow_max": float
-       |       ├── "city_near": "the city that the river is near"
+       |       ├── "city_near": "the closest city that the river is near"
        |       ├── stations
                       └── [i]
        |        |       ├── "weather_station_id": str
-       |        |       ├── "distance_mi_station": int
+       |        |       ├── "distance_mi_station": float
        |        |       ├── "temp_max": float
        |        |       ├── "temp_min": float
        |        |       ├── "missing_precip": int
@@ -42,4 +42,4 @@ ORDER BY distance, rn;
 **Calculating Updates**
 
 ** Datetime Standardization**
-All dateline data has been standardized to the following format
+All date time data has been standardized to the following format `dt = datetime.strptime(x, "%Y-%m-%d %H:%M")`
