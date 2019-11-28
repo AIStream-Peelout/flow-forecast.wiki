@@ -1,29 +1,39 @@
 **Setting up experiments**
 
-We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSONNet configuration files to effectively track experiments. To get started define a configuration file:
+We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSONNet configuration files to effectively track experiments. To get started define a configuration file in the following format:
 
 ```json
 {
-"model_name": "name of model here",
+"model_name": string,
+"model_type": string 
 "model_params": {
-  "
+  ""
  },
 "dataset_params":
 {
-"batch_size":int,
-"forecast_history":int,
-"forecast_length":int 
+"training_path": string 
+"validation_path": string 
+"test_path": string
+"batch_size":integer,
+"forecast_history":integer,
+"forecast_length":integer 
 },
 "training_params":
 {
+"loss":string
+"criterion":string
+"lr": number
+"epochs": integer
+
 }
 
-"wandb":bool
+"wandb":boolean
 
 }
 
 ```
-Model parameters should include all necessary parameters to initialize your model. Dataset parameters include things like batch size, 
+Model parameters should include all necessary parameters to initialize your model for instance if your model is
+. Dataset parameters include things like batch size, 
 
 **Adding additional models**
 All models should include be setup in the following format.  By
