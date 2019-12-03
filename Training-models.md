@@ -20,11 +20,16 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 },
 "training_params":
 {
-"loss":string
-"criterion":string
-"lr": number
-"epochs": integer
+   "criterion":string
+   "optimizer": string
+   "lr": number
+   "epochs": integer
 
+}
+"GCS":{
+   "run_save_path": string,
+   "project_id": string
+   
 }
 
 "wandb":boolean
