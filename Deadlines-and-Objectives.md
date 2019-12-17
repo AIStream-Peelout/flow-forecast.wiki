@@ -1,9 +1,9 @@
 **ICLR Climate Workshop February 4th**
-- Have dataset ready and fully prepared. W 
+- Have dataset ready and fully prepared.
 - Have simple DA-RNN + Transformer baseline
 - Finalize evaluation metrics
-- Explore if one neural network given lat and longitude can predict for all streams/rivers at (i.e. one network for them all v.s. separate network for each)
-- Explore (if time) different configurations of transformer (i.e 1DConv vs LinearLayer etc)
+- Explore if one neural network given lat and longitude can predict for all streams/rivers (i.e. one network for them all v.s. separate network for each)
+- Explore (if there is time) different configurations of transformer (i.e 1DConv vs LinearLayer etc)
 
 **Transfer learning on time series paper** 
 - Ideally this would be complete for ICML deadline of 2/1 but that is likely not possible at this point given that the dataset is not even ready. However, goal would be publication in main track of major ML conference not only workshop track.
