@@ -45,10 +45,10 @@ Model parameters should include all necessary parameters to initialize your mode
     "encoder_layers": integer
    }
 ```
-. Dataset parameters include things like batch size, 
+Dataset parameters include things like batch size, file paths, and anything the data loader will need.
 
-**Adding additional models**
-All models should include be setup in the following format.  By
+**Adding additional models (base classes)**
+All models included be setup in the following format.  Basically just subclass TimeModelBase and  
 
 ```
 class TimeSeriesModel(TimeModelBase):
