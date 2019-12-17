@@ -1,13 +1,18 @@
 **ICLR Climate Workshop February 4th**
-- Have dataset ready and fully prepared 
+- Have dataset ready and fully prepared. W 
 - Have simple DA-RNN + Transformer baseline
 - Finalize evaluation metrics
+- Explore if one neural network given lat and longitude can predict for all streams/rivers at (i.e. one network for them all v.s. separate network for each)
+- Explore (if time) different configurations of transformer (i.e 1DConv vs LinearLayer etc)
 
 **Transfer learning on time series paper** 
-- Ideally this would be complete for ICML deadline of 2/1 but that is likely not possible at this point.
+- Ideally this would be complete for ICML deadline of 2/1 but that is likely not possible at this point given that the dataset is not even ready. However, goal would be publication in main track of major ML conference not only workshop track.
 - Evaluate the effects of pre-training on solar/wind data and other "semi-related" time series data
-- Evaluate if trained neural networks on specific basins in one part of the country can effectively predict basins in other regions of the country given only limited time series data. Explore exactly where this threshold is (i.e. if pertained on n rivers is training on 1 year of data, 1 week, 1 day, enough for target river???).
-- Explore if one neural network given lat and longitude can predict for all streams/rivers at (i.e. one network for them all v.s. )
-- Investigate if 
+- Evaluate if neural networks trained on specific basins in one part of the country can effectively predict basins in other regions of the country given only limited time series data. Explore exactly where this threshold is (i.e. if pre-trained on n rivers is training on 1 year of data, 1 week, 1 day, enough for target river???).
+- Investigate if pertaining on flow data could improve neural network performance on time series data (i.e wind, solar, even medical). Transfer learning has proven highly effective in for DL on images (even completely unrelated) would be good to study on time series.
 
-**Multimodal Flood Inundation forecasting/Dataset (i.e. task 2)**
+**Flash flood damage forecasting/Dataset (i.e. task 2)**
+- Build dataset for forecasting damage done by flash floods.
+- Construct out of aerial imagery + previously built time series dataset + flash flood (SNAP) data
+- Study multimodal deep learning models that incorporate static aerial images with dynamic time series data
+- If possible also predict maximum flood depth (though don't know of source for this data)
