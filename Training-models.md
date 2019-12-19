@@ -32,7 +32,10 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
    
 }
 
-"wandb":boolean
+"wandb": {
+          "name":string,
+          "tags":List[string]
+         }
 
 }
 
