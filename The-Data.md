@@ -2,10 +2,11 @@ Meta data information is stored in a json file in the following format. Each riv
 ```
 ├────────
        │   └── "river"
-       │       ├── "river_gage_id": "str"
-       |       ├── "river_flow_raw_path": "path to gage_id_final.csv"
-       |       ├── "months_retrieved": "mm/dd/yyyy-mm/dd/yyyy"
-       |       ├── "missing_flows_rows_count": int
+       │       ├── "river_gage_id": str,
+       |       ├── "elevation": float,
+       |       ├── "river_flow_raw_path": "path to gage_id_final.csv",
+       |       ├── "months_retrieved": "mm/dd/yyyy-mm/dd/yyyy",
+       |       ├── "missing_flows_rows_count": int,
        |       ├── "dam_controlled": "yes/no/unknown"
        |       ├── "frozen-months": "mm/dd-mm/dd"
        |       ├── "latitude": float
