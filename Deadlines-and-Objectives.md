@@ -16,3 +16,33 @@
 - Construct out of aerial imagery + previously built time series dataset + flash flood (SNAP) data
 - Study multimodal deep learning models that incorporate static aerial images with dynamic time series data
 - If possible also predict maximum flood depth (though don't know of source for this data)
+
+```python
+class MultiAttnHeadSimple(torch.nn.Module):
+    def __init__(self, number_time_series:int, seq_len:int=10, d_model:int=128, num_heads:int=8, dropout:int=0.1):
+        """A self-attention ""
+        super().__init__()
+        self.dense_shape = torch.nn.Linear(number_time_series, d_model)
+        self.pe = SimplePositionalEncoding(d_model)
+        self.multi_attn = MultiheadAttention(embed_dim=d_model, num_heads=num_heads, dropout=dropout)
+        self.final_layer = torch.nn.Linear(d_model, 1)
+        self.length_data = seq_len
+    def forward(self, x:torch.Tensor, mask:torch.Tensor=None):
+    """
+    Preforms forward pass 
+    :param x torch.Tensor: A tensor with dimensions (B, L, M). 
+    Where B is the batch size, L is the length of the time series, 
+    and M is the number of time series. 
+    :param mask: A mask to mask out subsequent time steps 
+    See https://pytorch.org/docs/master/_modules/torch/nn/modules/transformer.html#Transformer for more info
+    """
+        x = self.dense_shape(x)
+        x = self.pe(x)
+        x = x.permute(1,0,2)
+        if mask is None:
+            x = self.multi_attn(x, x, x)[0]
+        else: 
+            x = self.multi_attn(x, x, x, attn_mask=mask)[0]
+        x = self.final_layer(x)
+        return x.view(-1, self.length_data)
+```
