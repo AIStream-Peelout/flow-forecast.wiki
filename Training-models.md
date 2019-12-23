@@ -10,10 +10,10 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
   ""
  },
 "dataset_params":
-{. "type": string  # Default is CSVDataLoader
-   "training_path": string 
-   "validation_path": string 
-   "test_path": string
+{. "type": string  
+   "training_path": list 
+   "validation_path": list
+   "test_path": list
    "batch_size":integer,
    "forecast_history":integer,
    "forecast_length":integer 
@@ -49,7 +49,7 @@ Model parameters should include all necessary parameters to initialize your mode
     "encoder_layers": integer
    }
 ```
-Dataset parameters include things like batch size, file paths, and anything the data loader will need. 
+Dataset parameters include things like batch size, file paths, and anything the data loader will need.
 
 **Adding additional models (base classes)**
 All models included be setup in the following format.  Basically just subclass TimeModelBase and  
