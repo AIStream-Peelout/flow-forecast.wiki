@@ -22,7 +22,10 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 {
    "criterion":string
    "optimizer": string
-   "lr": number
+   "opt_params":{
+        "lr": number
+        "momentum": number 
+        }
    "epochs": integer
 
 }
