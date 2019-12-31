@@ -22,7 +22,7 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 {
    "criterion":string
    "optimizer": string
-   "opt_params":{
+   "optim_params":{
         "lr": number
         "momentum": number 
         }
