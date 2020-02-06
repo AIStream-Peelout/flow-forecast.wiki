@@ -6,7 +6,7 @@
 - Explore if one neural network given lat and longitude can predict for all streams/rivers (i.e. one network for them all v.s. separate network for each)
 - Explore (if there is time) different configurations of transformer (i.e 1DConv vs LinearLayer etc)
 
-**Transfer learning and meta-data integration on time series paper (May 16 for Neurips)** 
+**Transfer learning and meta-data integration on time series paper (May 23 for Neurips)** 
 - Ideally this would be complete for ~ICML deadline of 2/1~ Neurips main conference track. Goal for this paper would be publication in main track of major ML conference not only workshop track.
 - Evaluate the effects of pre-training on solar/wind data and other "semi-related" time series data
 - Evaluate if neural networks trained on specific basins in one part of the country can effectively predict basins in other regions of the country given only limited time series data. Explore exactly where this threshold is (i.e. if pre-trained on n rivers is training on 1 year of data, 1 week, 1 day, enough for target river???).
