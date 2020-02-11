@@ -24,10 +24,17 @@ The coefficient of determination (or R-squared) is a classical evaluation method
 
 **Recommendation**: Due to the reasons listed above R-squared would not be the preferred metric of choice for this problem. For more information around the arguments against using R-squared, these [lecture notes](http://www.stat.cmu.edu/~cshalizi/mreg/15/lectures/10/lecture-10.pdf) contain additional details. See page 17 for the section on R-squared.
 
+4. **Nash-Sutcliffe Efficiency (NSE)**
+
+The NSE is used to assess the predictive power of hydrological models and can be understood as 1 minus the ratio of the residual error over the difference in observed minus average discharge. This metric is in fact very similar to R-squared and can range from - infinity to 1, where NSE = 1 corresponds to a perfectly accurate model. The only difference between the formula for NSE and R-squared is that R-squared uses a predicted value for yhat and NSE uses a simulated value .
+
+Disadvatages: As stated by Alexmex on [stack exchange](https://stats.stackexchange.com/questions/185898/difference-between-nash-sutcliffe-efficiency-and-coefficient-of-determination/230002), the largest disadvantage of NSE is the fact that the differences between the observed and predicted values are calculated as squared values. As a result larger values in a time series are strongly overestimated whereas lower values are neglected (Legates and McCabe, 1999). For the quantification of runoff predictions this leads to an overestimation of the model performance during peak flows and an underestimation during low flow conditions. Similar to r2, the Nash-Sutcliffe is not very sensitive to sys- tematic model over- or underprediction especially during low flow periods.
+
+**Recommendation**: Given the disadvantages of this metric, I would not recommend using it for evaluation. 
 
 ## Proposed Alternatives
 
-In this section we propose 2 alternative metrics that could be used to evaluate river flow forecasts.
+In this section we propose an alternative metric that can be used to evaluate river flow forecasts.
 
 ### **1. MASE**
 
@@ -44,14 +51,12 @@ In the quintessential time series book [Forecasting: Principles & Practice](http
 * Division by zero occurs in the trivial case where all input time series are equal (i.e constant)
 * Assumes MAE is a relevant foundation on which to compute performance
 
-### Formula: 
 
-
-
-
-2. ### **2. NSE** ###
+### **3. KGE** ###
 
 ### Summary
+
+KGE stands for Kling Gupta Efficiency
 
 
 ### Advantages: 
@@ -59,3 +64,4 @@ In the quintessential time series book [Forecasting: Principles & Practice](http
 ### Disadvantages
 
 ### Formula
+
