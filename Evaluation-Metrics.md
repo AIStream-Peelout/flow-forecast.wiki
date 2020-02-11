@@ -31,4 +31,8 @@ In this section we propose 2 alternative metrics that could be used to evaluate 
 
 1. **MASE** 
 
+In the quintessential time series book [Forecasting: Principles & Practice](https://otexts.com/fpp2/accuracy.html) Hyndman defines Mean Absolute Scaled Error (MASE) in section 3.4 Evaluating Forecast Accuracy.
+
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.scirp.org%2FHtml%2F11-6401225_28135.htm&psig=AOvVaw2ToFkEoUwIc2ztMe0qcxf_&ust=1581472509387000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKDmkbOyyOcCFQAAAAAdAAAAABAD)
+
 2. **NSE**
