@@ -1,5 +1,5 @@
 ### Target Variable
-The target variable we are intending to forecast is called **cfs** which stands for cubic feet per second measured as waterflow passing by a gauge. By design, **cfs** should be >= 0 , where cfs = 0 implies the water is perfectly still. In certain cases, gauges may malfunction and give a -9999 reading (this is common during winter months). For this reason, the data must be pre-processed to cleanse these anomalies. If the river is partially frozen by still flowing a gauge may generate null values for **cfs**.
+The target variable we are intending to forecast is called **cfs** which stands for cubic feet per second measured as waterflow passing by a gauge. By design, **cfs** should be >= 0 , where cfs = 0 implies the water is perfectly still. In certain cases, gauges may malfunction and give a -9999 reading (this is common during winter months). For this reason, the data must be pre-processed to cleanse these anomalies. If the river is partially frozen but still flowing a gauge may generate null values for **cfs**.
 
 ### Meta Data
 Meta data information is stored in a json file in the following format. Each river json file is named `gage_id.json` 
