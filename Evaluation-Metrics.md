@@ -53,6 +53,7 @@ In the quintessential time series book [Forecasting: Principles & Practice](http
 * Division by zero occurs in the trivial case where all input time series are equal (i.e constant)
 * Assumes MAE is a relevant foundation on which to compute performance
 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fstats.stackexchange.com%2Fquestions%2F371498%2Finterpreting-root-mean-square-error-rmse-when-dependent-variable-is-log-transf&psig=AOvVaw3nBeZyCRC0R_MgZu-FmdqR&ust=1581476772751000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNiX5ZzCyOcCFQAAAAAdAAAAABAD)
 
 ### **2. KGE** ###
 
