@@ -15,26 +15,24 @@ Modeling problems that involve time series of varying scales present a difficult
 * **Recommendation**: If observations of 0 occur frequently it is impossible to use these measures without artificially restricting the training data to positive data. 
 
 3. **Benchmark Approaches**
-
 * Examples: R-squared, Nash-Sutcliffe Efficiency (NSE)
 * Advantages: These are both well known in statistical literature / hydrology specifically.
-* Disadvantages:
+* Review: 
+The coefficient of determination (or R-squared) is a classical evaluation method that can be understood as the ratio between how good our model is versus a simple model that always predicts the average of all values. (Basically, it is comparing the fit of the chosen model with that of a horizontal straight line equal to the mean). A value close to 1 indicates our model has nearly zero error, a value close to 0 means our model is about as good as the mean baseline, and a value less than 0 indicates our model is worse than the straight horizontal line at modeling the data. 
 
-The coefficient of determination (or R-squared) is a classical evaluation method that can be understood as the ratio between how good our model is versus a simple model that always predicts the average of all values. (Basically, it is comparing the fit of the chosen model with that of a horizontal straight line equal to the mean). A value close to 1 indicates our model has nearly zero error, a value close to 0 means our model is about as good as the mean baseline, and a value less than 0 indicates our model is worse than the straight horizontal line at modeling the data. For our use case in forecasting river flows there are a few issues with using this to evaluate a neural network that are worth noting.
+
+**Disadvantages of R-squared:**
 * Problem 1: This measure is intended for use in evaluation performance of a linear model, and is meant to be considered in conjunction with residual plots. 
 * Problem 2: R-squared can be close to 1 even when the model is completely wrong
 * Problem 3:  R-squared can be arbitrarily low even when the model is well-calibrated
 * Problem 4: R-squared cannot be compared across datasets. It can be shown that the exact same model can have radically different R-squared values on different data.
 
-**Recommendation**: Due to the reasons listed above R-squared would not be the preferred metric of choice for this problem. For more information around the arguments against using R-squared, these [lecture notes](http://www.stat.cmu.edu/~cshalizi/mreg/15/lectures/10/lecture-10.pdf) contain additional details. See page 17 for the section on R-squared.
+**Disadvantages of NSE:**
 
-4. **Nash-Sutcliffe Efficiency (NSE)**
+As stated by Alexmex on [stack exchange](https://stats.stackexchange.com/questions/185898/difference-between-nash-sutcliffe-efficiency-and-coefficient-of-determination/230002), the largest disadvantage of NSE is the fact that the differences between the observed and predicted values are calculated as squared values. As a result larger values in a time series are strongly overestimated whereas lower values are neglected (Legates and McCabe, 1999). For the quantification of runoff predictions this leads to an overestimation of the model performance during peak flows and an underestimation during low flow conditions. Similar to r2, the Nash-Sutcliffe is not very sensitive to systematic model over or underprediction especially during low flow periods.
 
-The NSE is used to assess the predictive power of hydrological models and can be understood as 1 minus the ratio of the residual error over the difference in observed minus average discharge. This metric is in fact very similar to R-squared and can range from - infinity to 1, where NSE = 1 corresponds to a perfectly accurate model. The only difference between the formula for NSE and R-squared is that R-squared uses a predicted value for yhat and NSE uses a simulated value .
+**Recommendation**: Due to the inherent disadvantages outlined above it appears that neither of these metrics will be the optimal choice for evaluating model flow forecast performance. For additional information regarding the drawbacks of R-squared specifically we can refer to these  [lecture notes](http://www.stat.cmu.edu/~cshalizi/mreg/15/lectures/10/lecture-10.pdf) contain additional details. See page 17 for the section on R-squared.
 
-Disadvantages: As stated by Alexmex on [stack exchange](https://stats.stackexchange.com/questions/185898/difference-between-nash-sutcliffe-efficiency-and-coefficient-of-determination/230002), the largest disadvantage of NSE is the fact that the differences between the observed and predicted values are calculated as squared values. As a result larger values in a time series are strongly overestimated whereas lower values are neglected (Legates and McCabe, 1999). For the quantification of runoff predictions this leads to an overestimation of the model performance during peak flows and an underestimation during low flow conditions. Similar to r2, the Nash-Sutcliffe is not very sensitive to sys- tematic model over- or underprediction especially during low flow periods.
-
-**Recommendation**: Given the disadvantages of this metric, I would not recommend using it for evaluation. 
 
 ## Proposed Alternatives
 
@@ -56,7 +54,7 @@ In the quintessential time series book [Forecasting: Principles & Practice](http
 * Assumes MAE is a relevant foundation on which to compute performance
 
 
-### **3. KGE** ###
+### **2. KGE** ###
 
 ### Summary
 
