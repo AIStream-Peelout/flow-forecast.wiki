@@ -2,21 +2,25 @@
 
 Modeling problems that involve time series of varying scales present a difficult challenge regarding model evaluation. In this section we review two classes of commonly used metrics and justify reasons for avoiding them in our use case.
 
-1. **Class 1: scale-dependent measures** 
+1. **Scale-dependent measures** 
 * Examples: MSE, RMSE, MAE, and MAE 
 * Advantage: These metrics are highly interpretable as they emphasize the difference between actual and fitted values.
 * Disadvantages: The difference between actual and fitted values is highly influenced by the scale of any particular time series. For example, river flows in a small creek will always be smaller than a major river, therefore the scale of residual errors will depend on the particular time series in question. This means these metrics lose any meaningful interpretation once results from multiple time series are aggregated together.
 * **Recommendation**: Should not be used to evaluate such problems as the scale of the errors is dependent on the scale of the time series, so 
 
-2. **Class 2: Percentage based measures** 
+2. **Percentage based measures** 
 * Examples: MAPE, MdAPE, RMSPE, RMdSPE, sMAPE, and sMdAPE 
 * Advantage: Being scale-independent, these are frequently used to compare forecast performance across data sets. 
 * Disadvantages: Can be infinite or undefined if observed values can be 0. Additionally, they follow a dramatically skewed distribution when observed values are close to 0. This skewness can be stabilized using transformations (such as logarithms) but 
 * **Recommendation**: If observations of 0 occur frequently it is impossible to use these measures without artificially restricting the training data to positive data. 
 
-3. **R-squared**
+3. **Benchmark Approaches**
 
-The coefficient of determination (or R-squared) is a classical evaluation method that can be understood as the ratio between how good our model is versus a simple model that always predicts the average of all values. (Basically, it is comparing the fit of the chosen model with that of a horizontal straight line equal to the mean). A value close to 1 indicates our model has nearly zero error, a value close to 0 means our model is about as good as the mean baseline, and a value less than 0 indicates our model is worse than the straight horizontal line at modeling the data. For our use case in forecasting river flows there are a few issues with using this to evaluate a neural netowrk that are worth noting.
+* Examples: R-squared, Nash-Sutcliffe Efficiency (NSE)
+* Advantages: These are both well known in statistical literature / hydrology specifically.
+* Disadvantages:
+
+The coefficient of determination (or R-squared) is a classical evaluation method that can be understood as the ratio between how good our model is versus a simple model that always predicts the average of all values. (Basically, it is comparing the fit of the chosen model with that of a horizontal straight line equal to the mean). A value close to 1 indicates our model has nearly zero error, a value close to 0 means our model is about as good as the mean baseline, and a value less than 0 indicates our model is worse than the straight horizontal line at modeling the data. For our use case in forecasting river flows there are a few issues with using this to evaluate a neural network that are worth noting.
 * Problem 1: This measure is intended for use in evaluation performance of a linear model, and is meant to be considered in conjunction with residual plots. 
 * Problem 2: R-squared can be close to 1 even when the model is completely wrong
 * Problem 3:  R-squared can be arbitrarily low even when the model is well-calibrated
