@@ -29,10 +29,33 @@ The coefficient of determination (or R-squared) is a classical evaluation method
 
 In this section we propose 2 alternative metrics that could be used to evaluate river flow forecasts.
 
-1. **MASE** 
+### **1. MASE**
 
-In the quintessential time series book [Forecasting: Principles & Practice](https://otexts.com/fpp2/accuracy.html) Hyndman defines Mean Absolute Scaled Error (MASE) in section 3.4 Evaluating Forecast Accuracy.
+### Summary
+In the quintessential time series book [Forecasting: Principles & Practice](https://otexts.com/fpp2/accuracy.html) Hyndman defines Mean Absolute Scaled Error (MASE) in section 3.4 Evaluating Forecast Accuracy. In simplest terms, MASE can be understood as the ratio of MAE from the desired model over MAE of the benchmark model. Then, MASE < 1 would verify that the neural network is outperforming the naive baseline, MASE > 1 would imply errors from the naive baseline are smaller than the network. 
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.scirp.org%2FHtml%2F11-6401225_28135.htm&psig=AOvVaw2ToFkEoUwIc2ztMe0qcxf_&ust=1581472509387000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKDmkbOyyOcCFQAAAAAdAAAAABAD)
+### Advantages: 
+* Symmetrical and resistant to outliers
+* Because the numerator and denominator both involve values on the scale of the original data, the quotient is by design independent of the scale of the data. 
+* We can aggregate MASE statistics across thousands of rivers and still maintain a meaningful interpretation of model performance, in aggregate.
 
-2. **NSE**
+### Disadvantages
+* Requires the establishing of a naive baseline ( a random walk or mean forecast)
+* Division by zero occurs in the trivial case where all input time series are equal (i.e constant)
+* Assumes MAE is a relevant foundation on which to compute performance
+
+### Formula: 
+
+
+
+
+2. ### **2. NSE** ###
+
+### Summary
+
+
+### Advantages: 
+
+### Disadvantages
+
+### Formula
