@@ -1,6 +1,6 @@
 **~ICLR Climate Workshop February 4th~ Most likely ICML Climate Workshop 4/1**
 
-* Timeline:
+Timeline:
 * Workshops announced ICML: 3/7
 * Submission deadline ICML: ?
 * Conference: July 12-18th in Austria
