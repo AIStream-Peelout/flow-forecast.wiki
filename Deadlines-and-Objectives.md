@@ -1,5 +1,11 @@
 **~ICLR Climate Workshop February 4th~ Most likely ICML Climate Workshop 4/1**
 
+* Timeline:
+* Workshops announced ICML: 3/7
+* Submission deadline ICML: ?
+* Conference: July 12-18th in Austria
+
+Paper goals:
 - Have dataset ready and fully prepared (this includes soil depth, lat/long, elevation, and other catchment attributes from CAMELs)
 - Have simple LSTM, DA-RNN, and Transformer baseline
 - Finalize evaluation metrics
