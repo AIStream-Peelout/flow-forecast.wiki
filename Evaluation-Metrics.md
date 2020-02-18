@@ -31,6 +31,9 @@ The coefficient of determination (or R-squared) is a classical evaluation method
 
 As stated by Alexmex on [stack exchange](https://stats.stackexchange.com/questions/185898/difference-between-nash-sutcliffe-efficiency-and-coefficient-of-determination/230002), the largest disadvantage of NSE is the fact that the differences between the observed and predicted values are calculated as squared values. As a result larger values in a time series are strongly overestimated whereas lower values are neglected (Legates and McCabe, 1999). For the quantification of runoff predictions this leads to an overestimation of the model performance during peak flows and an underestimation during low flow conditions. Similar to r2, the Nash-Sutcliffe is not very sensitive to systematic model over or underprediction especially during low flow periods.
 
+NSE criterion consists of three components: correlation, bias and a
+measure of variability. In order to maximize NSE the variability has to be underestimated. Further, the bias is scaled by the standard deviation in the observed values, which complicates a comparison between basins.
+
 **Recommendation**: Due to the inherent shortcomings outlined above it appears that neither of these metrics will be the optimal choice for evaluating model flow forecast performance. For additional information regarding the drawbacks of R-squared specifically we can refer to these  [lecture notes](http://www.stat.cmu.edu/~cshalizi/mreg/15/lectures/10/lecture-10.pdf) contain additional details. See page 17 for the section on R-squared.
 
 
@@ -59,7 +62,10 @@ In the quintessential time series book [Forecasting: Principles & Practice](http
 
 ### Summary
 
-KGE stands for Kling Gupta Efficiency
+KGE stands for Kling Gupta Efficiency and is easily formulated by computing the Euclidian distance of the three NSE components from the ideal point. This avoids the problems associated with NSE (but also introduces
+new problems).
+
+[KGE Case Study in Journal of Hydrology](http://www.meteo.mcgill.ca/~huardda/articles/gupta09.pdf)
 
 
 ### Advantages: 
