@@ -1,11 +1,14 @@
 ### Getting Flowing
+
+Our repository makes it incredibly easy to take a existing CSV file(s) and train a model to forecast on them. We have some basic tutorials below with more extensive documentation underneath. 
+
 [Basic Tutorial Video](https://www.youtube.com/watch?v=LEawuk0o7sw)
 
 [Tutorial Notebook](https://colab.research.google.com/drive/1u2xHJI_z-XoLTeFYGRzYS5PjdZGRakyG?usp=sharing)
 
 [COVID-19 Forecasting Notebook](https://github.com/CoronaWhy/task-ts/blob/master/notebooks/Pre_training_on_Solar_and_Wind_Data.ipynb)
 
-**Setting up experiments**
+### Setting up experiments ###
 
 We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON configuration files to effectively track experiments. To get started define a configuration file in the following format:
 
@@ -51,7 +54,7 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 }
 
 ```
-Model parameters should include all necessary parameters to initialize your model for instance if your model init function is `def __init__(self, hidden_layer_dim, encoder_layers)` then you model_params would be 
+**Model parameters** should include all necessary parameters to initialize your model for instance if your model init function is `def __init__(self, hidden_layer_dim, encoder_layers)` then you model_params would be 
 ```
 "model_params":
    {
@@ -59,7 +62,8 @@ Model parameters should include all necessary parameters to initialize your mode
     "encoder_layers": integer
    }
 ```
-Dataset parameters include things like batch size, file paths, and anything the data loader will need. Data params also allows you define a `train_end` and a `valid_start` parameters if all your data is in the same CSV file. We also support automated methods to interpolate data. 
+
+**Dataset parameters** include things like batch size, file paths, and anything the data loader will need. Data params also allows you define a `train_end` and a `valid_start` parameters if all your data is in the same CSV file. We also support automated methods to interpolate data. 
 
 ```
 "dataset_params":
@@ -80,12 +84,8 @@ Dataset parameters include things like batch size, file paths, and anything the 
     }
 
 ```
+
+** Optional parameters** 
+
 ### Defining Weights and Biases Sweep Configuration
 
-**Adding additional models (base classes)**
-All models included be setup in the following format.  Basically just subclass TimeModelBase and  
-
-```
-class TimeSeriesModel(TimeModelBase):
-   def __init__(self):
-      # include typical model init stuff here.
