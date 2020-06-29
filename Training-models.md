@@ -1,3 +1,5 @@
+[Tutorial Video](https://www.youtube.com/watch?v=LEawuk0o7sw)
+
 **Setting up experiments**
 
 We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSONNet configuration files to effectively track experiments. To get started define a configuration file in the following format:
