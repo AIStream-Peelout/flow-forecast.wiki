@@ -59,7 +59,7 @@ Model parameters should include all necessary parameters to initialize your mode
     "encoder_layers": integer
    }
 ```
-Dataset parameters include things like batch size, file paths, and anything the data loader will need. Data params also allows you define a `train_end` and a `validation_start` parameters if all your data is in the same CSV file. 
+Dataset parameters include things like batch size, file paths, and anything the data loader will need. Data params also allows you define a `train_end` and a `valid_start` parameters if all your data is in the same CSV file. We also support automated methods to interpolate data. 
 
 ```
 "dataset_params":
@@ -73,8 +73,8 @@ Dataset parameters include things like batch size, file paths, and anything the 
        "train_end": int(train_number),
        "valid_start":int(train_number+1),
        "valid_end": int(validation_number),
-       "target_col": [file_path.split('.')[0].split('/')[1]],
-       "relevant_cols": [file_path.split('.')[0].split('/')[1], "month", "weekday"],
+       "target_col": ["milk_price"],
+       "relevant_cols": ["milk_price", "gallons_produced"],
        "scaler": "StandardScaler", 
        "interpolate": False
     }
