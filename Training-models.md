@@ -3,9 +3,11 @@
 
 [Tutorial Notebook](https://colab.research.google.com/drive/1u2xHJI_z-XoLTeFYGRzYS5PjdZGRakyG?usp=sharing)
 
+[COVID-19 Forecasting Notebook](https://github.com/CoronaWhy/task-ts/blob/master/notebooks/Pre_training_on_Solar_and_Wind_Data.ipynb)
+
 **Setting up experiments**
 
-We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSONNet configuration files to effectively track experiments. To get started define a configuration file in the following format:
+We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON configuration files to effectively track experiments. To get started define a configuration file in the following format:
 
 ```
 {
@@ -57,7 +59,28 @@ Model parameters should include all necessary parameters to initialize your mode
     "encoder_layers": integer
    }
 ```
-Dataset parameters include things like batch size, file paths, and anything the data loader will need.
+Dataset parameters include things like batch size, file paths, and anything the data loader will need. Data params also allows you define a `train_end` and a `validation_start` parameters if all your data is in the same CSV file. 
+
+```
+"dataset_params":
+    {  "class": "default",
+       "training_path": file_path,
+       "validation_path": file_path,
+       "test_path": file_path,
+       "batch_size":wandb_config["batch_size"],
+       "forecast_history":wandb_config["forecast_history"],
+       "forecast_length":wandb_config["out_seq_length"],
+       "train_end": int(train_number),
+       "valid_start":int(train_number+1),
+       "valid_end": int(validation_number),
+       "target_col": [file_path.split('.')[0].split('/')[1]],
+       "relevant_cols": [file_path.split('.')[0].split('/')[1], "month", "weekday"],
+       "scaler": "StandardScaler", 
+       "interpolate": False
+    }
+
+```
+### Defining Weights and Biases Sweep Configuration
 
 **Adding additional models (base classes)**
 All models included be setup in the following format.  Basically just subclass TimeModelBase and  
