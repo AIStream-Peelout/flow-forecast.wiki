@@ -1,4 +1,7 @@
-[Tutorial Video](https://www.youtube.com/watch?v=LEawuk0o7sw)
+### Getting Flowing
+[Basic Tutorial Video](https://www.youtube.com/watch?v=LEawuk0o7sw)
+
+[Tutorial Notebook](https://colab.research.google.com/drive/1u2xHJI_z-XoLTeFYGRzYS5PjdZGRakyG?usp=sharing)
 
 **Setting up experiments**
 
