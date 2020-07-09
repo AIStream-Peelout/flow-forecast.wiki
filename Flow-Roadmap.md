@@ -10,4 +10,5 @@
 |---|---|---|
 | Adding new models   |   |   |   |   |
 | Model deployment features  |   |   |   |   |
-|   |   |   |   |   |
+| Platform integration  |   |   |   |   |
+| Meta-data functionality |   |   |   |   |
