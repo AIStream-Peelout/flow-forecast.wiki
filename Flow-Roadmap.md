@@ -9,5 +9,5 @@
 | Focus Area  | Relevant Tickets   | Goal Completion |         
 |---|---|---|
 | Adding new models   |   |   |   |   |
-|   |   |   |   |   |
+| Model deployment features  |   |   |   |   |
 |   |   |   |   |   |
