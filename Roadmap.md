@@ -15,5 +15,6 @@
 | Adding additional base models  |  |   Medium |   |   |
 | Adding more loss functions |  |   Medium |   |   |
 | Documentation|  |   Medium |   |   |
+| Interpretability | | Very High| | |
 
 ## Long term outlook 
