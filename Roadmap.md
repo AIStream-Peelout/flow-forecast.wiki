@@ -10,7 +10,7 @@
 |---|---|---|---|
 |  Meta-data incorporation | We want to enable users to incorporate static meta-data into forecasts. To do this we need to add modules for auto-encoders, semi-supervised embeddings techniques as well as model synthesis    |  Medium |   |   |
 |  Deployment/extended evaluation interface | We want to allow users to deploy models easily to production environments without having to refactor outputs. We also want to enable continuous evaluation as new temporal data appears.  |  High  |   |   |
-| Platform Integration  | We need to enable integration  | High   |   |   |
+| Platform Integration  | We need to enable integration with other commonly used platforms such as Amazon Web Services, Microsoft Azure and Go | High   |   |   |
 | Multi-task learning support |   | Medium |  |   |
 | Adding additional base models  |  |   Medium |   |   |
 | Adding more loss functions |  |   Medium |   |   |
