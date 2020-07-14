@@ -9,7 +9,7 @@
 |  Objective |  Overview   |  Priority | Related Issues  |
 |---|---|---|---|
 |  Meta-data incorporation | We want to enable users to incorporate static meta-data into forecasts. To do this we need to add modules for auto-encoders, semi-supervised embeddings techniques as well as model synthesis    |  Medium | <li> </li>  |   |
-|  Deployment/extended evaluation interface | We want to allow users to deploy models easily to production environments without having to refactor outputs. We also want to enable continuous evaluation as new temporal data appears.  |  High  | <li> Evaluation https://github.com/AIStream-Peelout/flow-forecast/issues/83</li>  |   |
+|  Deployment/extended evaluation interface | We want to allow users to deploy models easily to production environments without having to refactor outputs. We also want to enable continuous evaluation as new temporal data appears.  |  High  | <li> [Inference mode] (https://github.com/AIStream-Peelout/flow-forecast/issues/83)</li>  |   |
 | Platform Integration  | We need to enable integration with other commonly used platforms such as Amazon Web Services, Microsoft Azure and Go | High   | <li> [Dataverse and G-Cloud integration](https://github.com/AIStream-Peelout/flow-forecast/issues/13)</li>  |   |
 | Multi-task learning support |  | Medium |  |   |
 | Adding additional base models  |  |   Medium |   |   |
