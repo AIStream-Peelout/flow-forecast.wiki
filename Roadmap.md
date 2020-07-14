@@ -7,8 +7,9 @@
 ## Current Objectives 
 |  Objective |  Overview   |  Priority | Related Issues  |
 |---|---|---|---|
-|  Meta-data incorporation |   |   |   |   |
-|  Deployment/extended evaluation interface |   | - High  |   |   |
-| Platform Integration  |   | -High   |   |   |
-| Multi-task learning support |   |   |   |   |
-| Adding additional base models  |   |   |   |   |
+|  Meta-data incorporation |   |  Medium |   |   |
+|  Deployment/extended evaluation interface |   |  High  |   |   |
+| Platform Integration  |   | High   |   |   |
+| Multi-task learning support |   | Medium  |  |   |
+| Adding additional base models  |  |   Medium |   |   |
+| Adding more loss functions |  |   Medium |   |   |
