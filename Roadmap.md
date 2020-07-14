@@ -9,6 +9,6 @@
 |---|---|---|---|
 |  Meta-data incorporation |   |   |   |   |
 |  Deployment/extended evaluation interface |   | - High  |   |   |
-| Platform Integration  |   |   |   |   |
+| Platform Integration  |   | -High   |   |   |
 | Multi-task learning support |   |   |   |   |
 | Adding additional base models  |   |   |   |   |
