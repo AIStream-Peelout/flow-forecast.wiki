@@ -11,8 +11,9 @@ All PRs require at least one approving review.
 
 ## Getting setup locally
 
-To get setup local you can install our repository in development mode from the master branch. To do this run 
+To get setup local you can install our repository in development mode from the master branch (or whatever branch you are using). To do this run 
 
 ```
+cd flow-forecast
 python setup.py develop
 ```
