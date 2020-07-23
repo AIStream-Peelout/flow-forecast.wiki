@@ -15,8 +15,8 @@
 | Adding additional base models  |  |   Medium | <li> [Add XC Attention Model](https://github.com/AIStream-Peelout/flow-forecast/issues/81) |   |
 | Adding more loss functions |  |   Medium |   |   |
 | Documentation|  |   Medium |   |   |
-| Interpretability | | High| | |
-| Bug Fixes| | Very High| | |
+| Interpretability | We want to make predictions interpretable to various stake holders (both technical and non-technical)| High| | |
+| Bug Fixes| Obviously existing bugs that lead to incorrect results or unexpected behavior should be fixed. | Very High| | |
 
 ## Long term outlook 
 
