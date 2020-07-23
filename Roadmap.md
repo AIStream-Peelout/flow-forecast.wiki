@@ -3,7 +3,7 @@
 * Provide users an easy to use platform for any deep forecasting task.
 * Allow users to easily track experiments and explore best parameters. 
 * Enable users to easily combine multiple modalities of data to improve performance.
-* Facilitate explainablyty with easy to use dashboard so both ML users and non-technical stakeholders can gain insights.
+* Facilitate explainability with easy to use dashboard so both ML users and non-technical stakeholders can gain insights into model predictions.
 
 ## Current Objectives 
 |  Objective |  Overview   |  Priority | Related Issues  |
@@ -12,10 +12,12 @@
 |  Deployment/extended evaluation interface | We want to allow users to deploy models easily to production environments without having to refactor outputs. We also want to enable continuous evaluation as new temporal data appears.  |  High  | <li> [Inference mode](https://github.com/AIStream-Peelout/flow-forecast/issues/83)</li>  |   |
 | Platform Integration  | We need to enable integration with other commonly used platforms such as Amazon Web Services, Microsoft Azure and Go | High   | <li> [Dataverse and G-Cloud integration](https://github.com/AIStream-Peelout/flow-forecast/issues/13)</li>  |   |
 | Multi-task learning support |  | Medium |  |   |
-| Adding additional base models  |  |   Medium |   |   |
+| Adding additional base models  |  |   Medium |   |  <li> [Add XC Attention Model](https://github.com/AIStream-Peelout/flow-forecast/issues/81) |
 | Adding more loss functions |  |   Medium |   |   |
 | Documentation|  |   Medium |   |   |
 | Interpretability | | Very High| | |
+| Bug Fixes| | Very High| | |
 
 ## Long term outlook 
+
 
