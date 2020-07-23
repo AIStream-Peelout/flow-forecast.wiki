@@ -1,4 +1,4 @@
-Check out [the projects](https://github.com/AIStream-Peelout/flow-forecast/projects) for information on the active projects. Before starting work on a PR please comment on the relevant issue or create a new one. Once you begin work link the PR to the proper issue. 
+Check out [the projects page](https://github.com/AIStream-Peelout/flow-forecast/projects) for information on the active projects. Before starting work on a PR please comment on the relevant issue or create a new one. Once you begin work link the PR to the proper issue. 
 
 ## Code Style 
 We use Flake8 and mypy. 
@@ -8,3 +8,11 @@ All functions and newly added code require unit tests.
 
 ## Peer review
 All PRs require at least one approving review.
+
+## Getting setup locally
+
+To get setup local you can install our repository in development mode from the master branch. To do this run 
+
+```
+python setup.py develop
+```
