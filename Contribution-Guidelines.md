@@ -1,5 +1,7 @@
 Check out [the projects page](https://github.com/AIStream-Peelout/flow-forecast/projects) for information on the active projects. Before starting work on a PR please comment on the relevant issue or create a new one. Once you begin work link the PR to the proper issue. 
 
+[Video Live Coding Sessions](https://www.youtube.com/watch?v=yJJ1rLV586U)
+
 ## Code Style 
 We use Flake8 and mypy. 
 
