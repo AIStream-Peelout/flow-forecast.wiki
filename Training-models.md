@@ -1,6 +1,6 @@
 ### Getting Flowing
 
-Our repository makes it incredibly easy to take a existing CSV file(s) and train a model to forecast on them. We have some basic tutorials below with more extensive documentation underneath. 
+Our repository makes it incredibly easy to take existing CSV file(s) and train a model to forecast on them. We have some basic tutorials below with more extensive documentation underneath. 
 
 [Basic Tutorial Video](https://www.youtube.com/watch?v=LEawuk0o7sw)
 
@@ -87,7 +87,11 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 
 ```
 
+** Inference Params **
+
 ** Optional parameters** 
+You can choose to add parameters such as the following 
+early_stopping
 
 ### Defining Weights and Biases Sweep Configuration
 
