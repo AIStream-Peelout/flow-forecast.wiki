@@ -6,12 +6,13 @@ Check out [the projects page](https://github.com/AIStream-Peelout/flow-forecast/
 - New time series models 
 - New time series loss functions 
 - Bug fixes 
+- Meta data embedding models. 
 
 ## Code Style 
-We use Flake8 and mypy. Currently, we are a PyTorch only repository. 
+We use Flake8 and mypy. Currently, we are a PyTorch only repository in terms of model frameworks. 
 
 ## Unit tests
-All functions and newly added code require unit tests. 
+All functions and newly added code require unit tests. Existing unit tests must pass.
 
 ## Peer review
 All PRs require at least one approving review.
