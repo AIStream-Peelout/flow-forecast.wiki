@@ -86,6 +86,12 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
     }
 
 ```
+**Forward Params**
+In 99% of cases this will simply be:
+```
+"forward_params":{
+}
+```
 
 **Inference Parameters**
 
@@ -95,13 +101,13 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 
 - early_stopping
 ```
-early_stopping:{
+"early_stopping":{
 "patience": 2
 }
 ```
 - sweep (either true or false). This must be set to true if you plan to use a Wandb sweep. 
 - wandb (either true or false). Set to false if you are planning on using a sweep. Only set to true if you are using Wandb without a sweep.
--
+- 
 
 ### Defining Weights and Biases Sweep Configuration
 
