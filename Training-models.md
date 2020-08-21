@@ -56,7 +56,7 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 }
 
 ```
-**Model parameters** should include all necessary parameters to initialize your model for instance if your model init function is `def __init__(self, hidden_layer_dim, encoder_layers)` then you model_params would be 
+**Model parameters** should include all necessary parameters to initialize your model for instance if your model init function is `def __init__(self, hidden_layer_dim, encoder_layers)` then your model_params would be 
 ```
 "model_params":
    {
