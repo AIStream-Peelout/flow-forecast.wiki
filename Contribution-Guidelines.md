@@ -7,6 +7,7 @@ Check out [the projects page](https://github.com/AIStream-Peelout/flow-forecast/
 - New time series loss functions 
 - Bug fixes 
 - Meta data embedding models. 
+- Documentation updates and fixes
 
 ## Code Style 
 We use Flake8 and mypy. Currently, we are a PyTorch only repository in terms of model frameworks. 
