@@ -87,11 +87,9 @@ We take inspiration from [AllenNLP](https://allennlp.org/tutorials) and use JSON
 
 ```
 
-** Inference Params **
+**Inference Parameters **
 
-** Optional parameters** 
-You can choose to add parameters such as the following 
-early_stopping
+**Optional parameters** 
 
 ### Defining Weights and Biases Sweep Configuration
 
