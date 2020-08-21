@@ -6,7 +6,9 @@ Our repository makes it incredibly easy to take a existing CSV file(s) and train
 
 [Tutorial Notebook](https://colab.research.google.com/drive/1u2xHJI_z-XoLTeFYGRzYS5PjdZGRakyG?usp=sharing)
 
-[COVID-19 Forecasting Notebook](https://github.com/CoronaWhy/task-ts/blob/master/notebooks/Pre_training_on_Solar_and_Wind_Data.ipynb)
+[Solar Forecasting Notebook](https://github.com/CoronaWhy/task-ts/blob/master/notebooks/Pre_training_on_Solar_and_Wind_Data.ipynb)
+
+[COVID-19 Forecasting Notebook](https://github.com/CoronaWhy/task-ts/blob/master/notebooks/COVID_Covariate_Forecast-1.5.ipynb)
 
 ### Setting up experiments ###
 
