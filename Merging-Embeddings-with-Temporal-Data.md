@@ -1,10 +1,15 @@
-Things to modify: 
+# Merging Embedding Data
 
-Design choices core: 
-1. Have meta-data saved to 
-2. Utilize the meta-data in
+For information on how this relates to COVID-19 forecasts [see here](https://github.com/CoronaWhy/task-ts/wiki/Metadata-Incorporation)
 
--  TS models themselves. Usually need to add additional layers.
-- Forward function to accept "m" as parameter to stand for meta-data
+## Core Architectural Solution 
 
-## Approaches 
+### Continue training meta-embedding model
+
+**Model performance benefits**:
+
+**Technical Implementation**
+
+### Save static embedding to website and incorporate them
+
+## Concatenation of Meta-Embedding Data
