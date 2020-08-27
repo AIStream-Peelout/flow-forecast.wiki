@@ -31,4 +31,8 @@ Would the meta_embedding model have to initialized in the actual `torch.nn.Modul
 ### Save static embedding to cloud storage and enable retrieval from there
 
 
-## Concatenation of Meta-Embedding Data
+## Combining of Meta-Embedding Data
+
+### Vanilla Concatenation
+
+### Other  
