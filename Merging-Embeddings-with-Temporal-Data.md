@@ -35,6 +35,11 @@ Would the meta_embedding model have to initialized in the actual `torch.nn.Modul
 
 ### Vanilla Concatenation
 
+
+### Bi-linear layer 
+
+### Bi-linear pooling
+
 ### Other  
 
 ## Testing Notebooks:
