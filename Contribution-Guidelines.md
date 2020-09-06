@@ -26,3 +26,7 @@ To get setup local you can install our repository in development mode from the m
 cd flow-forecast
 python setup.py develop
 ```
+
+## Adding 
+
+## Adding loss functions 
