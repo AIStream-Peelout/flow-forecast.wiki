@@ -27,6 +27,8 @@ cd flow-forecast
 python setup.py develop
 ```
 
-## Adding 
+## Adding models
+Models generally require three things: 
+1. 
 
 ## Adding loss functions 
