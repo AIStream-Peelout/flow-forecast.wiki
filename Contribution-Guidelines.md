@@ -32,8 +32,13 @@ Models generally require four things:
 1. Creating the model as PyTorch module. 
 2. Adding the new model to the dict by importing
 3. Adding an example model JSON config file. 
-4. Adding a unit test in circleci
+4. Adding a unit test
 
-Complicating factors involve 
+Complicating factors involve:
+
+- Models that take parameters other than X and metadata in forward_params. 
+- Models that return 
+
+Please plan with the repository owners before undertaking above models. 
 
 ## Adding loss functions 
