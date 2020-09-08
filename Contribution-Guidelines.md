@@ -29,7 +29,7 @@ python setup.py develop
 
 ## Adding models
 Models generally require four things: 
-1. Creating the model as PyTorch module. 
+1. Creating the model as a PyTorch module (i.e both __init__ and forward method). 
 2. Adding the new model to the dict by importing
 3. Adding an example model JSON config file. 
 4. Adding a unit test
