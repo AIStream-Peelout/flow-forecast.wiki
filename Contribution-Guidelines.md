@@ -29,15 +29,15 @@ python setup.py develop
 
 ## Adding models
 Models generally require four things: 
-1. Creating the model as a PyTorch module (i.e both __init__ and forward method). 
-2. Adding the new model to the dict by importing
-3. Adding an example model JSON config file. 
+1. Creating the model as a PyTorch module. 
+2. Adding the new model to the dict by importing and mapping it to class. 
+3. Adding an example model JSON config file in the tests directory. 
 4. Adding a unit test
 
 Complicating factors involve:
 
 - Models that take parameters other than X and metadata in forward_params. 
-- Models that return 
+- Models that return a tensor not in the shape (batch_size, seq_len, n_results)
 
 Please plan with the repository owners before undertaking above models. 
 
