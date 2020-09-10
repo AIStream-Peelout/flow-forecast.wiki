@@ -14,3 +14,5 @@ Currently we have almost no support for dataverse, however we are hoping to chan
 
 ## AWS
 - 
+
+## InfluxDB
